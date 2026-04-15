@@ -1,0 +1,19 @@
+Options -MultiViews
+DirectoryIndex index.php
+RewriteEngine On
+
+# Redirect legacy folder-style URLs to clean public URLs.
+RewriteRule ^index\.html/?$ / [R=301,L,NC]
+RewriteRule ^index\.html/index\.html$ / [R=301,L,NC]
+RewriteRule ^index\.php$ / [R=301,L,NC]
+RewriteRule ^index\.html/index-ar\.html$ /index-ar.html [R=301,L,NC]
+RewriteRule ^index\.html/(About|blog|careers|contactus|gallery|our-machines|product)(-ar)?\.html$ /$1$2.html [R=301,L,NC]
+
+# Keep direct file/folder access working.
+RewriteCond %{REQUEST_FILENAME} -f [OR]
+RewriteCond %{REQUEST_FILENAME} -d
+RewriteRule ^ - [L]
+
+# Serve the site from the current /index.html folder while exposing clean URLs.
+RewriteRule ^index-ar\.html$ index.html/index-ar.html [L,NC]
+RewriteRule ^(About|blog|careers|contactus|gallery|our-machines|product)(-ar)?\.html$ index.html/$1$2.html [L,NC]

@@ -1,0 +1,389 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="UTF-8">
+  <title>نوترا فود - للصناعات الغذائية الفاخرة</title>
+  <meta name="description" content="نوترا فود هي شركة رائدة في مجال الصناعات الغذائية توفر منتجات عالية الجودة في جميع أنحاء المنطقة. اكتشف منتجاتنا الممتازة.">
+  <meta name="keywords" content="نوترا فود, الصناعات الغذائية, منتجات الألبان, حليب مجفف, عدس أحمر, الإمارات">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <base href="/index.html/">
+  <style>
+    .product-modal { position: fixed; inset: 0; z-index: 3000; display: none !important; }
+    .product-modal.is-open { display: block !important; }
+    .product-modal-backdrop { position: absolute; inset: 0; background: rgba(9, 18, 36, 0.78); }
+    .product-modal-dialog {
+      position: relative; z-index: 1; width: min(920px, calc(100% - 2rem)); margin: 4vh auto;
+      background: #fff; border-radius: 28px; box-shadow: 0 28px 70px rgba(0,0,0,0.28);
+      overflow: hidden; display: grid; grid-template-columns: minmax(280px, 380px) 1fr;
+    }
+    .product-modal-media {
+      background: linear-gradient(180deg, #f7f8fb 0%, #eceff5 100%);
+      min-height: 360px; display: flex; align-items: center; justify-content: center; padding: 2rem;
+    }
+    .product-modal-media img { width: 100%; max-width: 320px; max-height: 320px; object-fit: contain; display: block; }
+    .product-modal-content { padding: 2rem 2.4rem; display: flex; flex-direction: column; justify-content: center; gap: 0.85rem; }
+    .product-modal-content h3 { color: var(--primary-color); font-size: clamp(1.7rem, 3vw, 2.4rem); line-height: 1.2; margin: 0; }
+    .product-modal-content p { color: var(--text-muted); font-size: 1rem; line-height: 1.9; margin: 0; }
+    body.modal-open { overflow: hidden; }
+    @media (max-width: 700px) {
+      .product-modal-dialog { width: calc(100% - 1rem); margin: 1rem auto; grid-template-columns: 1fr; }
+      .product-modal-media { min-height: 240px; padding: 1.5rem 1.5rem 1rem; }
+      .product-modal-content { padding: 1.5rem; }
+    }
+  </style>
+  
+  <link rel="stylesheet" href="style.css">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+  
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "Organization",
+    "url": "https://nutrafoodindustries.com/",
+    "logo": "pics/nutra-logo.png.png",
+    "name": "NUTRA FOOD"
+  }
+  </script>
+</head>
+<body>
+
+  <!-- HEADER -->
+  <header>
+    <div class="nav-container">
+      <a href="/index.php" class="nav-logo">
+        <img src="pics/nutra-logo.png.png" alt="شعار نوترا فود" onerror="this.src='https://via.placeholder.com/200x60/0b1a30/d4af37?text=NUTRA+FOOD';" />
+      </a>
+      
+      <nav class="nav-links">
+        <a href="/index.php">الرئيسية</a>
+        <a href="/About-ar.html">من نحن</a>
+        <a href="/product-ar.html">منتجاتنا</a>
+        <a href="/gallery-ar.html">المعرض</a>
+        <a href="/blog-ar.html">المدونة</a>
+        <a href="/our-machines-ar.html">معداتنا</a>
+        <a href="/careers-ar.html">الوظائف</a>
+        <a href="/contactus-ar.html">اتصل بنا</a>
+      </nav>
+      
+      <div class="nav-actions">
+        <!-- Language Switcher -->
+        <a href="/" class="lang-switch"><i class="fas fa-globe"></i> English</a>
+        <button class="menu-toggle"><i class="fas fa-bars"></i></button>
+      </div>
+    </div>
+  </header>
+
+  <!-- HERO SECTION -->
+  <section class="hero" id="home">
+    <div class="hero-content">
+      <div class="hero-text">
+        <h1 class="text-white"><!-- CMS:hero_title_ar -->مرحباً بكم في <span class="text-gold">نوترا فود</span><!-- /CMS:hero_title_ar --></h1>
+        <p><!-- CMS:hero_subtitle_ar -->شريككم الموثوق في منتجات الألبان والأغذية الفاخرة. نقدم لكم التميز والجودة العالية في كل عبوة.<!-- /CMS:hero_subtitle_ar --></p>
+        <div>
+          <a href="#contact" class="btn-primary">اطلب تسعيرة</a>
+          <a href="#about" class="btn-outline">اكتشف المزيد</a>
+        </div>
+      </div>
+      <div class="hero-image">
+        <img src="pics/hero-splash.png" alt="منتجات نوترا فود" onerror="this.src='https://images.unsplash.com/photo-1550583724-b2692b85b150?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&q=80';"/>
+      </div>
+    </div>
+  </section>
+
+  <!-- ABOUT SECTION -->
+  <section class="section bg-light" id="about">
+    <div class="container">
+      <h2 class="section-title"><!-- CMS:about_title_ar -->عن <span class="text-gold">نوترا فود</span><!-- /CMS:about_title_ar --></h2>
+      <div class="grid-3">
+        <div class="card">
+          <i class="fas fa-award card-icon"></i>
+          <h3>قادة الصناعة</h3>
+          <p>نوترا فود هي شركة رائدة مقرها الإمارات متخصصة في صناعة الألبان عالية الجودة والبقوليات الفاخرة، نتعامل مع أفضل المنتجين عالمياً.</p>
+        </div>
+        <div class="card">
+          <i class="fas fa-calendar-check card-icon"></i>
+          <h3>تأسست على الجودة</h3>
+          <p>منذ تأسيسنا في عام 2015، نركز بشكل كبير على مسحوق الحليب كامل الدسم والعدس الأحمر الفاخر لتلبية طلبات السوق.</p>
+        </div>
+        <div class="card">
+          <i class="fas fa-globe card-icon"></i>
+          <h3>الانتشار العالمي</h3>
+          <p>نخدم الأسواق المحلية والعالمية بشغف لا يتزعزع نحو الجودة العالية، الابتكار المستمر، والاستدامة البيئية.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- IMPACT COUNTER SECTION -->
+  <section class="section bg-dark text-center">
+    <div class="container">
+      <h2 class="section-title text-white">تأثيرنا العالمي</h2>
+      <div class="stats-grid" id="stats-section">
+        <div>
+          <i class="fas fa-users card-icon"></i>
+          <h2 class="text-gold counter" data-target="500" data-suffix="+">0</h2>
+          <p>عميل سعيد</p>
+        </div>
+        <div>
+          <i class="fas fa-award card-icon"></i>
+          <h2 class="text-gold counter" data-target="18" data-suffix="+">0</h2>
+          <p>جوائز عالمية</p>
+        </div>
+        <div>
+          <i class="fas fa-boxes card-icon"></i>
+          <h2 class="text-gold counter" data-target="50" data-suffix="k+">0</h2>
+          <p>منتج مباع</p>
+        </div>
+        <div>
+          <i class="fas fa-globe card-icon"></i>
+          <h2 class="text-gold counter" data-target="24" data-suffix="">0</h2>
+          <p>دولة نخدمها</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- WHAT WE OFFER -->
+  <section class="section" id="services">
+    <div class="container">
+      <h2 class="section-title">ماذا نقدم؟</h2>
+      <div class="grid-3">
+        <div class="card">
+          <i class="fas fa-cow card-icon"></i>
+          <h3>منتجات الألبان</h3>
+          <p>أساساً مسحوق الحليب كامل الدسم (سريع الذوبان والعادي) مستورد من نيوزيلندا وبولندا وأستراليا.</p>
+        </div>
+        <div class="card">
+          <i class="fas fa-seedling card-icon"></i>
+          <h3>البقوليات الفاخرة</h3>
+          <p>العدس الأحمر بأنواعه الكامل والمجروش بأعلى معايير الجودة العالمية.</p>
+        </div>
+        <div class="card">
+          <i class="fas fa-box-open card-icon"></i>
+          <h3>حلول التعبئة</h3>
+          <p>خيارات تعبئة مرنة تبدأ من 20 جرام وحتى 25 كجم، شاملة العبوات الفاخرة والعلب المعدنية.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- FEATURED PRODUCTS -->
+  <section class="section">
+    <div class="container">
+      <h2 class="section-title">المنتجات المميزة</h2>
+      <div class="product-grid" style="grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));">
+        <!-- Product 1 -->
+        <div class="product-item">
+          <img src="product/product1_new.jpeg" alt="حليب نوترا فود كامل الدسم" class="product-img" onerror="this.src='https://via.placeholder.com/300x200?text=Milk+Pouch';">
+          <div class="product-info">
+            <h3>حليب نوترا فود كامل الدسم</h3>
+            <p>حليب كامل الدسم في عبوة عملية. غني بالكالسيوم والعناصر الغذائية الأساسية لصحتك اليومية.</p>
+            <button type="button" class="btn-outline product-view-btn"
+              data-product-name="حليب نوترا فود كامل الدسم"
+              data-product-image="/index.html/product/product1_new.jpeg"
+              data-product-description="استمتع بأنقى طعم مع حليب نوترا فود كامل الدسم. معالج بعناية فائقة ليحتفظ بجميع فوائده الطبيعية من كالسيوم وفيتامينات، ليضمن مشروباً صحياً ومنعشاً لجميع أفراد الأسرة.">
+              عرض المنتج
+            </button>
+          </div>
+        </div>
+        <!-- Product 2 -->
+        <div class="product-item">
+          <img src="product/product2_new.jpeg" alt="حليب مجفف ABA سريع الذوبان" class="product-img" onerror="this.src='https://via.placeholder.com/300x200?text=Milk+Powder';">
+          <div class="product-info">
+            <h3>حليب مجفف ABA سريع الذوبان</h3>
+            <p>مسحوق حليب كامل الدسم وسريع الذوبان بجودة عالية. قوام كريمي ناعم وغني بالفيتامينات.</p>
+            <button type="button" class="btn-outline product-view-btn"
+              data-product-name="حليب مجفف ABA سريع الذوبان"
+              data-product-image="/index.html/product/product2_new.jpeg"
+              data-product-description="مسحوق حليب ABA يوفر قواماً كريمياً ومذاقاً رائعاً. مُدعم بالفيتامينات الأساسية ليكون الخيار الأمثل للشرب، الطبخ، وصناعة الحلويات؛ مما يجعله أساسياً في مطبخك.">
+              عرض المنتج
+            </button>
+          </div>
+        </div>
+        <!-- Product 3 -->
+        <div class="product-item">
+          <img src="product/product3_new.jpeg" alt="عدس أحمر فاخر من نوترا فود" class="product-img" onerror="this.src='https://via.placeholder.com/300x200?text=Red+Lentils';">
+          <div class="product-info">
+            <h3>عدس أحمر نوترا فود</h3>
+            <p>عدس أحمر منتقى بعناية، يتميز بقوام نظيف وسرعة في الطهي، ويعتبر مصدراً مهماً للبروتين النباتي.</p>
+            <button type="button" class="btn-outline product-view-btn"
+              data-product-name="عدس أحمر نوترا فود"
+              data-product-image="/index.html/product/product3_new.jpeg"
+              data-product-description="نُقدم لكم عدس نوترا فود الأحمر، والمستورد من أفضل المزارع العالمية. يتم تنظيفه وفرزه بدقة لضمان طهي سريع ونكهة غنية لجميع وجباتك المفضلة.">
+              عرض المنتج
+            </button>
+          </div>
+        </div>
+        <!-- Product 4 -->
+        <div class="product-item">
+          <img src="product/product4_new.jpeg" alt="بقوليات نوترا فود المتنوعة" class="product-img" onerror="this.src='https://via.placeholder.com/300x200?text=Pulses';">
+          <div class="product-info">
+            <h3>بقوليات نوترا فود المتنوعة</h3>
+            <p>تشكيلة فاخرة من البقوليات والحبوب، معبأة بعناية فائقة للحفاظ على نضارتها وطعمها الطبيعي.</p>
+            <button type="button" class="btn-outline product-view-btn"
+              data-product-name="بقوليات نوترا فود المتنوعة"
+              data-product-image="/index.html/product/product4_new.jpeg"
+              data-product-description="اكتشف مجموعتنا المتميزة من البقوليات المتنوعة. يتم معالجة وتغليف كل عبوة بأعلى التقنيات للحفاظ على النضارة القصوى والمذاق الطبيعي الصحي، مثالية للوصفات المغذية والشهية.">
+              عرض المنتج
+            </button>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <div class="product-modal" id="product-modal" aria-hidden="true" hidden>
+    <div class="product-modal-backdrop" data-close-product-modal></div>
+    <div class="product-modal-dialog" role="dialog" aria-modal="true" aria-labelledby="product-modal-title">
+      <div class="product-modal-media">
+        <img src="" alt="" id="product-modal-image">
+      </div>
+      <div class="product-modal-content">
+        <h3 id="product-modal-title"></h3>
+        <p id="product-modal-description"></p>
+      </div>
+    </div>
+  </div>
+
+  <!-- LATEST BLOGS -->
+  <section class="section">
+    <div class="container">
+      <h2 class="section-title">أحدث المقالات</h2>
+      <div class="product-grid">
+        <!-- Blog 1 -->
+        <div class="product-item">
+          <div class="product-info">
+            <span style="color: var(--accent-color); font-size: 0.9rem; font-weight: 600;">أخبار الصناعة</span>
+            <h3 style="margin-top: 0.5rem;">كيف تقود جودة الحليب نجاح الصناعات الغذائية</h3>
+            <p style="font-size: 0.9rem; margin-top: 1rem;">اكتشف لماذا تهم جودة مسحوق الحليب كامل الدسم في إنتاج منتجات أعلى قيمة.</p>
+            <a href="/blog-ar.html" style="color: var(--primary-color); font-weight: 700; margin-top: 1rem; display: inline-block;">اقرأ المزيد <i class="fas fa-arrow-left"></i></a>
+          </div>
+        </div>
+        <!-- Blog 2 -->
+        <div class="product-item">
+          <div class="product-info">
+            <span style="color: var(--accent-color); font-size: 0.9rem; font-weight: 600;">الاستدامة</span>
+            <h3 style="margin-top: 0.5rem;">التعبئة الصديقة للبيئة: ما الذي ينجح في الأسواق؟</h3>
+            <p style="font-size: 0.9rem; margin-top: 1rem;">اكتشف توجهات التعبئة والتغليف الحديثة والمستدامة في المنطقة.</p>
+            <a href="/blog-ar.html" style="color: var(--primary-color); font-weight: 700; margin-top: 1rem; display: inline-block;">اقرأ المزيد <i class="fas fa-arrow-left"></i></a>
+          </div>
+        </div>
+        <!-- Blog 3 -->
+        <div class="product-item">
+          <div class="product-info">
+            <span style="color: var(--accent-color); font-size: 0.9rem; font-weight: 600;">نصائح</span>
+            <h3 style="margin-top: 0.5rem;">5 أسرار للحصول على الطعم المثالي للعدس الأحمر</h3>
+            <p style="font-size: 0.9rem; margin-top: 1rem;">يكشف خبراؤنا النصائح العملية لشراء وتخزين وطهي العدس الأحمر الممتاز.</p>
+            <a href="/blog-ar.html" style="color: var(--primary-color); font-weight: 700; margin-top: 1rem; display: inline-block;">اقرأ المزيد <i class="fas fa-arrow-left"></i></a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- FOOTER -->
+  <footer id="contact">
+    <div class="footer-grid">
+      <div class="footer-brand">
+        <img src="pics/nutra-logo.png.png" alt="شعار نوترا فود" class="footer-logo" onerror="this.src='https://via.placeholder.com/200x60/0b1a30/d4af37?text=NUTRA+FOOD';">
+        <p>نوترا فود هي شريكك الأساسي في تقديم جودة غذائية فاخرة من منتجات الألبان والبقوليات محلياً وعالمياً.</p>
+        <div class="footer-social">
+          <a href="#" aria-label="Facebook"><i class="fab fa-facebook-f"></i></a>
+          <a href="#" aria-label="Instagram"><i class="fab fa-instagram"></i></a>
+          <a href="#" aria-label="LinkedIn"><i class="fab fa-linkedin-in"></i></a>
+          <a href="https://wa.me/971527830838" aria-label="WhatsApp"><i class="fab fa-whatsapp"></i></a>
+          <a href="mailto:Info@nutrafoodindustries.com" aria-label="Email"><i class="fas fa-envelope"></i></a>
+        </div>
+      </div>
+      <div class="footer-col">
+        <h4>روابط سريعة</h4>
+        <ul class="footer-links">
+          <li><a href="/index.php">الرئيسية</a></li>
+          <li><a href="/About-ar.html">من نحن</a></li>
+          <li><a href="/product-ar.html">المنتجات</a></li>
+          <li><a href="/our-machines-ar.html">معداتنا</a></li>
+        </ul>
+      </div>
+      <div class="footer-col">
+        <h4>الدعم</h4>
+        <ul class="footer-links">
+          <li><a href="/careers-ar.html">الوظائف</a></li>
+          <li><a href="/blog-ar.html">المدونة</a></li>
+          <li><a href="/gallery-ar.html">المعرض</a></li>
+          <li><a href="/contactus-ar.html">اتصل بنا</a></li>
+        </ul>
+      </div>
+      <div class="footer-col">
+        <h4>تواصل معنا</h4>
+        <ul class="footer-contact">
+          <li><i class="fas fa-map-marker-alt"></i> أم الثعوب 7، المنطقة الصناعية الجديدة، أم القيوين، الإمارات</li>
+          <li><i class="fas fa-phone"></i> +971 (05) 27830838</li>
+          <li><i class="fas fa-phone"></i> +971 (05) 27837383</li>
+          <li><i class="fas fa-phone"></i> +971 (06) 5369334</li>
+          <li><i class="fas fa-envelope"></i> Info@nutrafoodindustries.com</li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <p>&copy; 2026 صناعات نوترا فود. جميع الحقوق محفوظة.</p>
+      <p>الشركة الشريكة: مجموعة البراء</p>
+    </div>
+  </footer>
+
+  <!-- WhatsApp Float -->
+  <a href="https://wa.me/971527830838" class="whatsapp-float" target="_blank" rel="noopener" aria-label="تواصل عبر واتساب">
+    <i class="fab fa-whatsapp"></i>
+  </a>
+
+  <script src="script.js?v=2"></script>
+  <script>
+    (() => {
+      const modal = document.getElementById('product-modal');
+      if (!modal) return;
+      const modalImage = document.getElementById('product-modal-image');
+      const modalTitle = document.getElementById('product-modal-title');
+      const modalDescription = document.getElementById('product-modal-description');
+
+      const closeModal = () => {
+        modal.classList.remove('is-open');
+        modal.setAttribute('aria-hidden', 'true');
+        modal.hidden = true;
+        document.body.classList.remove('modal-open');
+      };
+
+      const openModal = (button) => {
+        modalTitle.textContent = button.dataset.productName || '';
+        modalDescription.textContent = button.dataset.productDescription || '';
+        modalImage.src = button.dataset.productImage || '';
+        modalImage.alt = button.dataset.productName || 'Product';
+        modalImage.onerror = () => {
+          modalImage.src = 'https://via.placeholder.com/420x320?text=Product';
+        };
+        modal.hidden = false;
+        modal.classList.add('is-open');
+        modal.setAttribute('aria-hidden', 'false');
+        document.body.classList.add('modal-open');
+      };
+
+      document.addEventListener('click', (event) => {
+        const button = event.target.closest('.product-view-btn');
+        if (button) {
+          event.preventDefault();
+          openModal(button);
+          return;
+        }
+
+        if (event.target.closest('[data-close-product-modal]')) {
+          closeModal();
+        }
+      });
+
+      document.addEventListener('keydown', (event) => {
+        if (event.key === 'Escape' && modal.classList.contains('is-open')) {
+          closeModal();
+        }
+      });
+    })();
+  </script>
+</body>
+</html>

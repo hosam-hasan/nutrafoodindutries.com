@@ -1,0 +1,126 @@
+<!DOCTYPE html>
+<html lang="en" dir="ltr">
+<head>
+  <meta charset="UTF-8">
+  <title>Products - NUTRA FOOD</title>
+  <meta name="description" content="Explore NUTRA FOOD's full range of premium dairy, lentils, olives, seeds and specialty food products.">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <base href="/index.html/">
+  <link rel="stylesheet" href="style.css">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+  <header>
+    <div class="nav-container">
+      <a href="/" class="nav-logo">
+        <img src="pics/nutra-logo.png.png" alt="NUTRA FOOD Logo" onerror="this.src='https://via.placeholder.com/200x60/0b1a30/d4af37?text=NUTRA+FOOD';" />
+      </a>
+      <nav class="nav-links">
+        <a href="/">Home</a>
+        <a href="/About.html">About Us</a>
+        <a href="/product.html" class="active">Products</a>
+        <a href="/gallery.html">Gallery</a>
+        <a href="/blog.html">Blog</a>
+        <a href="/our-machines.html">Our Machines</a>
+        <a href="/careers.html">Careers</a>
+        <a href="/contactus.html">Contact Us</a>
+      </nav>
+      <div class="nav-actions">
+        <a href="/product-ar.html" class="lang-switch"><i class="fas fa-globe"></i> العربية</a>
+        <button class="menu-toggle"><i class="fas fa-bars"></i></button>
+      </div>
+    </div>
+  </header>
+
+  <section class="hero product-hero">
+    <div class="container container-center">
+      <h1 class="text-white">Our <span class="text-gold">Products</span></h1>
+      <p class="text-white opacity-9">Premium Quality You Can Trust</p>
+    </div>
+  </section>
+
+  <section class="section bg-light">
+    <div class="container" style="max-width: 1200px;">
+
+      <!-- SECTION 1: MILK POWDER -->
+      <h2 class="category-heading">Full Cream Milk Powder</h2>
+      <div class="product-grid" id="dyn-milk" style="margin-bottom: 3rem;">
+        <!-- Populated dynamically by script.js -->
+      </div>
+
+      <!-- SECTION 2: LENTILS -->
+      <h2 class="category-heading" id="heading-lentils">NUTRA FOOD Lentils</h2>
+      <div class="product-grid" id="dyn-lentils" style="margin-bottom: 3rem;">
+        <!-- Populated dynamically by script.js -->
+      </div>
+
+      <!-- SECTION 3: OLIVES & SEEDS -->
+      <h2 class="category-heading" id="heading-olives">Olive Oil &amp; Seeds</h2>
+      <div class="product-grid" id="dyn-olives" style="margin-bottom: 4rem;">
+        <!-- Populated dynamically by script.js -->
+      </div>
+
+      <!-- SECTION 4: OTHER PREMIUM PRODUCTS -->
+      <h2 class="category-heading" id="heading-premium">Other Premium Products</h2>
+      <div class="premium-products-grid" id="dyn-premium">
+        <!-- Populated dynamically by script.js -->
+      </div>
+
+    </div>
+  </section>
+
+  <footer id="contact">
+    <div class="footer-grid">
+      <div class="footer-brand">
+        <img src="pics/nutra-logo.png.png" alt="NUTRA FOOD Logo" class="footer-logo" onerror="this.src='https://via.placeholder.com/200x60/0b1a30/d4af37?text=NUTRA+FOOD';">
+        <p>NUTRA FOOD is your dedicated partner in delivering high-quality dairy and pulse products locally and globally.</p>
+        <div class="footer-social">
+          <a href="#" aria-label="Facebook"><i class="fab fa-facebook-f"></i></a>
+          <a href="#" aria-label="Instagram"><i class="fab fa-instagram"></i></a>
+          <a href="#" aria-label="LinkedIn"><i class="fab fa-linkedin-in"></i></a>
+          <a href="https://wa.me/971527830838" aria-label="WhatsApp"><i class="fab fa-whatsapp"></i></a>
+          <a href="mailto:Info@nutrafoodindustries.com" aria-label="Email"><i class="fas fa-envelope"></i></a>
+        </div>
+      </div>
+      <div class="footer-col">
+          <h4>Quick Links</h4>
+          <ul class="footer-links">
+            <li><a href="/">Home</a></li>
+            <li><a href="/About.html">About Us</a></li>
+            <li><a href="/product.html">Products</a></li>
+            <li><a href="/our-machines.html">Machines</a></li>
+          </ul>
+      </div>
+      <div class="footer-col">
+          <h4>Support</h4>
+          <ul class="footer-links">
+            <li><a href="/careers.html">Careers</a></li>
+            <li><a href="/blog.html">Blog</a></li>
+            <li><a href="/gallery.html">Gallery</a></li>
+            <li><a href="/contactus.html">Contact Us</a></li>
+          </ul>
+      </div>
+      <div class="footer-col">
+        <h4>Contact Us</h4>
+        <ul class="footer-contact">
+          <li><i class="fas fa-map-marker-alt"></i> Umm Al Tho'ob 7, New Industrial Area, Umm Al Quwain U.A.E</li>
+          <li><i class="fas fa-phone"></i> +971 (05) 27830838</li>
+          <li><i class="fas fa-phone"></i> +971 (05) 27837383</li>
+          <li><i class="fas fa-phone"></i> +971 (06) 5369334</li>
+          <li><i class="fas fa-envelope"></i> Info@nutrafoodindustries.com</li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <p>&copy; 2026 NUTRA FOOD Industries. All rights reserved.</p>
+    </div>
+  </footer>
+
+  <!-- WhatsApp Float -->
+  <a href="https://wa.me/971527830838" class="whatsapp-float" target="_blank" rel="noopener" aria-label="Chat on WhatsApp">
+    <i class="fab fa-whatsapp"></i>
+  </a>
+
+  <script src="script.js?v=2"></script>
+</body>
+</html>
